@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">
+  <img href="LICENSE" src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">
   <img src="https://img.shields.io/badge/Claude%20Code-skill-7C4DFF" alt="Claude Code skill">
   <img src="https://img.shields.io/badge/runs%20through-usage%20limits-6D3FD8" alt="Runs through usage limits">
 </p>
