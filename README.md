@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Claude%20Code-skill-7C4DFF" alt="Claude Code skill">
   <img src="https://img.shields.io/badge/runs%20through-usage%20limits-6D3FD8" alt="Runs through usage limits">
 </p>
@@ -35,7 +35,14 @@ type **"I'm going to sleep"** or **"I'm going out"** and any work you give your 
 ## Quick start
 
 ```bash
-git clone https://github.com/<github-user>/overnight ~/.claude/skills/overnight
+npx github:conzxo/Overnight
+```
+
+That copies the skill into `~/.claude/skills/overnight`. Run it again to update, or add `--uninstall` to remove it. Or
+clone it there yourself:
+
+```bash
+git clone https://github.com/conzxo/Overnight ~/.claude/skills/overnight
 ```
 
 Start a new Claude Code session, give it work, and tell it you're leaving:
@@ -91,7 +98,8 @@ When the work is done, or when you're back, you get a report:
 | `templates/task-plan.md` | One in-depth plan per vacation task |
 | `templates/checker.md` | The scheduled checker |
 | `reference/` | Lessons from real nights, and the setup the checker relies on |
-| `tests/` | Fresh-session tests and a small sample project |
+| `bin/install.mjs`, `package.json` | The `npx` installer |
+| `tests/` | Fresh-session tests, a small sample project, and the installer's tests |
 
 ## FAQ
 

@@ -1,4 +1,8 @@
-# Fresh-session tests
+# Tests
+
+The `npx` installer has unit tests that spend nothing: `node --test tests/install-cli.test.mjs` (or `npm test`).
+
+## Fresh-session tests
 
 Each case runs one prompt in a brand-new `claude -p` session, in a throwaway copy of `fix-todo/`, and records which skills
 and tools fired. They use skill-router's runner, `tools/fresh-session.mjs`. Every run
