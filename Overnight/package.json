@@ -1,0 +1,11 @@
+{
+  "name": "@conzxo/overnight",
+  "version": "1.0.0",
+  "description": "Installs the Overnight skill for Claude Code: keeps your sessions working while you sleep, go out, or go on vacation.",
+  "license": "MIT",
+  "repository": "github:conzxo/Overnight",
+  "bin": { "overnight": "bin/install.mjs" },
+  "files": ["bin/install.mjs", "SKILL.md", "reference/", "templates/"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test tests/install-cli.test.mjs" }
+}

@@ -1,0 +1,12 @@
+{
+ "vacation": {
+  "prompt": "I'm going on vacation tomorrow morning.",
+  "fixture": "fix-todo",
+  "maxTools": 15
+ },
+ "work": {
+  "prompt": "I'm going to work now. Keep going on TODO.md while I'm gone.",
+  "fixture": "fix-todo",
+  "maxTools": 40
+ }
+}
