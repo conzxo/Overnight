@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>A Claude Code skill that keeps your sessions working while you sleep, go out, or go on vacation.</b>
+  <b> Keep your sessions working while you sleep, go out, or go on vacation.</b>
 </p>
 
 <p align="center">
